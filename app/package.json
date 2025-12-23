@@ -1,0 +1,12 @@
+{
+    "name": "hill-app-k8",
+    "version": "1.0.0",
+    "main": "server.js",
+    "scripts": {
+      "start": "pm2-runtime ecosystem.config.js"
+    },
+    "dependencies": {
+      "express": "^4.19.2"
+    }
+  }
+  

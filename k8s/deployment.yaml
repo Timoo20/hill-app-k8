@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hill-app-k8
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: hill-app-k8
+  template:
+    metadata:
+      labels:
+        app: hill-app-k8
+    spec:
+      containers:
+        - name: hill-app-k8
+          image: YOUR_DOCKERHUB_USERNAME/hill-app-k8:latest
+          ports:
+            - containerPort: 80
